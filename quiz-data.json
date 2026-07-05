@@ -1,617 +1,702 @@
 [
   {
+    "id": 1,
+    "question": "The Latin term used for 'at bedtime' is",
+    "options": ["Hora somni", "Mane", "Post cibos", "Inter cibos"],
+    "correct_answer": "Hora somni",
+    "explanation": "'Hora somni' (abbreviated as h.s.) translates to 'at bedtime'. 'Mane' means in the morning, 'post cibos' means after meals, and 'inter cibos' means between meals."
+  },
+  {
+    "id": 2,
+    "question": "Imperial weight measurement for one grain is equal to",
+    "options": ["60 mg", "64.8 mg", "100 mg", "30 mg"],
+    "correct_answer": "64.8 mg",
+    "explanation": "In the imperial system, 1 grain (gr) is equivalent to approximately 64.7989 milligrams, which is routinely rounded off to 64.8 mg in pharmaceutical calculations."
+  },
+  {
+    "id": 3,
+    "question": "The dynamic mechanism by which a drug produces its response is studied under",
+    "options": ["Pharmacokinetics", "Pharmacodynamics", "Pharmacotherapeutics", "Toxicology"],
+    "correct_answer": "Pharmacodynamics",
+    "explanation": "Pharmacodynamics is the branch of pharmacology that studies the biochemical and physiological effects of drugs and their mechanisms of action ('what the drug does to the body')."
+  },
+  {
+    "id": 4,
+    "question": "Biotransformation of a drug means",
+    "options": ["Absorption", "Distribution", "Metabolism", "Excretion"],
+    "correct_answer": "Metabolism",
+    "explanation": "Biotransformation is the chemical alteration of a drug molecule within a living organism, commonly catalyzed by hepatic enzymes (metabolism), to render it more water-soluble for excretion."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following processes does not require energy?",
+    "options": ["Active transport", "Passive diffusion", "Endocytosis", "Exocytosis"],
+    "correct_answer": "Passive diffusion",
+    "explanation": "Passive diffusion occurs down a concentration gradient (from higher to lower concentration) across a semipermeable membrane and does not consume cellular energy (ATP)."
+  },
+  {
+    "id": 6,
+    "question": "The time required for the plasma concentration of a drug to decrease by 50% is known as",
+    "options": ["Clearance", "Bioavailability", "Half-life", "Volume of distribution"],
+    "correct_answer": "Half-life",
+    "explanation": "The elimination half-life (t1/2) is the duration of time needed for the total concentration of a drug in the systemic blood plasma to be reduced by exactly half."
+  },
+  {
+    "id": 7,
+    "question": "Which route of administration has 100% bioavailability?",
+    "options": ["Oral", "Intravenous", "Subcutaneous", "Intramuscular"],
+    "correct_answer": "Intravenous",
+    "explanation": "Intravenous (IV) administration places the drug directly into the systemic circulation, completely bypassing absorption barriers and first-pass hepatic metabolism, resulting in 100% bioavailability."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a prodrug?",
+    "options": ["Enalapril", "Captopril", "Lisinopril", "Amlodipine"],
+    "correct_answer": "Enalapril",
+    "explanation": "Enalapril is an inactive prodrug that must undergo hepatic esterification by esterases into its active metabolite, enalaprilat, to exert its ACE-inhibiting effects."
+  },
+  {
+    "id": 9,
+    "question": "The cellular macromolecule to which a drug binds to initiate its response is called a",
+    "options": ["Enzyme", "Carrier", "Ion channel", "Receptor"],
+    "correct_answer": "Receptor",
+    "explanation": "A receptor is a specific cellular protein or macromolecule configured to recognize and selectively bind signaling molecules or drugs, triggering a subsequent intracellular cascade or response."
+  },
+  {
+    "id": 10,
+    "question": "An agent that binds to a receptor but fails to activate it, while blocking the action of an agonist, is a/an",
+    "options": ["Partial agonist", "Inverse agonist", "Antagonist", "Synergist"],
+    "correct_answer": "Antagonist",
+    "explanation": "An antagonist possesses receptor affinity but completely lacks intrinsic activity (efficacy). It blocks or dampens agonist-mediated responses by preventing agonist binding."
+  },
+  {
+    "id": 11,
+    "question": "Therapeutic index is a measure of a drug's",
+    "options": ["Potency", "Efficacy", "Safety", "Bioavailability"],
+    "correct_answer": "Safety",
+    "explanation": "The therapeutic index (TI = TD50 / ED50) quantifies the relative safety margin of a drug. A wider/larger therapeutic index signifies a safer profile between effective and toxic doses."
+  },
+  {
+    "id": 12,
+    "question": "A genetically determined abnormal reactivity to a chemical is called",
+    "options": ["Hypersensitivity", "Idiosyncrasy", "Tolerance", "Tachyphylaxis"],
+    "correct_answer": "Idiosyncrasy",
+    "explanation": "Idiosyncrasy is an uncharacteristic, genetically determined drug reaction peculiar to an individual, which does not involve a classic antigen-antibody immunological mechanism."
+  },
+  {
+    "id": 13,
+    "question": "Which system is primarily affected by digitalis toxicity?",
+    "options": ["Respiratory system", "Cardiovascular system", "Renal system", "Hepatic system"],
+    "correct_answer": "Cardiovascular system",
+    "explanation": "Digitalis cardiac glycosides (like digoxin) slow AV conduction and increase contractility. Toxicity profoundly manifests as life-threatening cardiac arrhythmias and conduction blocks."
+  },
+  {
+    "id": 14,
+    "question": "An unintended, harmful response to a drug occurring at standard therapeutic doses is a/an",
+    "options": ["Side effect", "Adverse drug reaction", "Toxic effect", "Idiosyncratic effect"],
+    "correct_answer": "Adverse drug reaction",
+    "explanation": "An Adverse Drug Reaction (ADR) is explicitly defined by the WHO as a noxious, unintended response to a drug that occurs at doses normally used in humans for prophylaxis, diagnosis, or therapy."
+  },
+  {
+    "id": 15,
+    "question": "Tachyphylaxis is defined as",
+    "options": ["Rapid development of drug tolerance", "Slow development of drug resistance", "Drug allergy", "Drug addiction"],
+    "correct_answer": "Rapid development of drug tolerance",
+    "explanation": "Tachyphylaxis is a medical term describing an acute, rapid onset of drug tolerance following repeated administrations of a drug over short intervals (e.g., ephedrine, tyramine)."
+  },
+  {
+    "id": 16,
+    "question": "The primary organ responsible for drug excretion is the",
+    "options": ["Liver", "Lungs", "Kidney", "Skin"],
+    "correct_answer": "Kidney",
+    "explanation": "While metabolic processing largely resides in the liver, the kidneys serve as the principal anatomical organs responsible for filtering and excreting water-soluble drugs and their metabolites via urine."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is a Phase II metabolic reaction?",
+    "options": ["Oxidation", "Reduction", "Hydrolysis", "Glucuronidation"],
+    "correct_answer": "Glucuronidation",
+    "explanation": "Phase I metabolic reactions introduce or unmask functional groups (via oxidation, reduction, hydrolysis). Phase II reactions are conjugation steps, such as glucuronidation, sulfation, and acetylation."
+  },
+  {
+    "id": 18,
+    "question": "What is the primary site of drug absorption following oral administration?",
+    "options": ["Stomach", "Small Intestine", "Large Intestine", "Esophagus"],
+    "correct_answer": "Small Intestine",
+    "explanation": "The small intestine provides a massive mucosal surface area due to microvilli, paired with a highly specialized vascular supply, making it the premier structural zone for oral drug absorption."
+  },
+  {
+    "id": 19,
+    "question": "The apparent volume of distribution (Vd) is calculated by dividing",
+    "options": ["Dose by clearance", "Dose by plasma concentration", "Clearance by elimination rate", "Plasma concentration by dose"],
+    "correct_answer": "Dose by plasma concentration",
+    "explanation": "The mathematical formula for the apparent volume of distribution is Vd = Amount of drug in the body (Dose) / Plasma drug concentration (C)."
+  },
+  {
+    "id": 20,
+    "question": "Which parameter indicates the efficiency of drug elimination from the body?",
+    "options": ["Bioavailability", "Half-life", "Clearance", "Volume of distribution"],
+    "correct_answer": "Clearance",
+    "explanation": "Clearance (Cl) expresses the absolute intrinsic capacity of the body to eliminate a drug, defined as the volume of plasma completely cleared of the drug per unit of time."
+  },
+  {
     "id": 21,
-    "question": "In tablet manufacturing, TALC is used as",
-    "options": ["Diluent", "Granulating agent", "Glidant", "Disintegrating agent"],
-    "correct_answer": "Glidant",
-    "explanation": "Talc reduces interparticulate friction, thereby improving the flow properties of tablet granules or powders from the hopper into the die cavity during compression."
+    "question": "The primary structural component of plant cell walls is",
+    "options": ["Starch", "Glycogen", "Cellulose", "Chitin"],
+    "correct_answer": "Cellulose",
+    "explanation": "Cellulose is a linear polysaccharide chain of beta-1,4-linked glucose units that serves as the key structural framework providing rigidity to plant cell walls."
   },
   {
     "id": 22,
-    "question": "SCHICK TEST is done to",
-    "options": [
-      "Detect the degree of immunity against Diphtheria.",
-      "Detect the degree of immunity against Tuberculosis",
-      "Detect the degree of immunity against Typhoid",
-      "identify the presence of Ketone bodies in urine"
-    ],
-    "correct_answer": "Detect the degree of immunity against Diphtheria.",
-    "explanation": "The Schick test is a diagnostic skin test used to determine whether or not a person is susceptible to or immune to Diphtheria, caused by Corynebacterium diphtheriae."
+    "question": "An essential element for thyroid hormone synthesis is",
+    "options": ["Iron", "Zinc", "Iodine", "Calcium"],
+    "correct_answer": "Iodine",
+    "explanation": "The thyroid gland concentrates iodide ions to iodinate tyrosine residues on thyroglobulin, which are essential for producing the hormones thyroxine (T4) and triiodothyronine (T3)."
   },
   {
     "id": 23,
-    "question": "Glycerin or Sorbitol is added to gelatin in the preparation of soft gelatin capsules as",
-    "options": ["Preservatives", "Plasticizer", "Polishing agent", "Sweetening agent"],
-    "correct_answer": "Plasticizer",
-    "explanation": "Plasticizers like glycerin, sorbitol, or propylene glycol are added to soft gelatin capsules to ensure flexibility, elasticity, and softness by reducing the glass transition temperature of gelatin."
+    "question": "Which of the following belongs to the family Solanaceae?",
+    "options": ["Digitalis", "Belladonna", "Senna", "Cinchona"],
+    "correct_answer": "Belladonna",
+    "explanation": "Atropa belladonna (deadly nightshade), a classic source of tropane alkaloids like atropine, is an established member of the Solanaceae family."
   },
   {
     "id": 24,
-    "question": "Principle of Size Reduction in Ball Mill is",
-    "options": ["Compression", "Impact", "Attrition", "Combination of Impact and Attrition"],
-    "correct_answer": "Combination of Impact and Attrition",
-    "explanation": "In a ball mill, size reduction occurs due to impact as balls drop from the top of the shell onto the material, and attrition as the balls roll and rub against each other and the material."
+    "question": "Which alkaloid is extracted from Cinchona bark?",
+    "options": ["Reserpine", "Quinine", "Morphine", "Atropine"],
+    "correct_answer": "Quinine",
+    "explanation": "Cinchona bark contains quinoline alkaloids, most notably quinine (used as an antimalarial drug) and quinidine (used as a class IA antiarrhythmic)."
   },
   {
     "id": 25,
-    "question": "Eugenia caryophyllus is the botanical name of",
-    "options": ["Clove", "Eucalyptus", "Coriander", "Cardamom"],
-    "correct_answer": "Clove",
-    "explanation": "Eugenia caryophyllus (synonym Syzygium aromaticum) belongs to the family Myrtaceae and is the botanical source for clove."
+    "question": "The primary therapeutic classification of Vincristine is as an",
+    "options": ["Antihypertensive", "Anticancer agent", "Antidiabetic", "Analgesic"],
+    "correct_answer": "Anticancer agent",
+    "explanation": "Vincristine is a natural vinca alkaloid derived from Catharanthus roseus that acts as a mitotic spindle inhibitor, widely used in cancer chemotherapy."
   },
   {
     "id": 26,
-    "question": "Who among the following is not an Ex-officio member of central council of Pharmacy Council of India",
-    "options": [
-      "Director General, Health Services",
-      "Drugs Controller of India",
-      "Director, Central Drugs Laboratory",
-      "Health Secretary, Govt. of India"
-    ],
-    "correct_answer": "Health Secretary, Govt. of India",
-    "explanation": "According to the Pharmacy Act 1948, the three ex-officio members of the PCI are the Director General of Health Services, the Drugs Controller of India, and the Director of the Central Drugs Laboratory."
+    "question": "Which of the following is a non-reducing sugar?",
+    "options": ["Glucose", "Fructose", "Maltose", "Sucrose"],
+    "correct_answer": "Sucrose",
+    "explanation": "Sucrose is a disaccharide where the anomeric carbons of both glucose and fructose are locked in a glycosidic bond, preventing the formation of an open-chain aldehyde or ketone to reduce Fehling's solution."
   },
   {
     "id": 27,
-    "question": "The limit test of Iron depends upon the interaction of iron with",
-    "options": ["Barium Sulphate reagent", "Diphenyl thiocarbazone", "Thioglycollic acid", "Mercuric Chloride"],
-    "correct_answer": "Thioglycollic acid",
-    "explanation": "The limit test of iron is based on the reaction of iron with thioglycollic acid in a medium citric acid buffered with ammonia, forming a pale pink to deep reddish-purple colored ferric thioglycollate complex."
+    "question": "The analytical test used specifically to detect the presence of carbohydrates is the",
+    "options": ["Biuret test", "Molisch's test", "Ninhydrin test", "Boniface test"],
+    "correct_answer": "Molisch's test",
+    "explanation": "Molisch's test is a sensitive general chemical color test for all carbohydrates, where concentrated acid dehydrates sugars into furfural derivatives that react with alpha-naphthol to form a purple ring."
   },
   {
     "id": 28,
-    "question": "In relation to emulsion, formation of a layer of relatively concentrated emulsion above or below the surface is known as",
-    "options": ["Cracking", "Creaming", "Mottling", "Phase inversion"],
-    "correct_answer": "Creaming",
-    "explanation": "Creaming is a reversible phase separation process in which dispersed droplets, driven by buoyancy or gravity, aggregate to form a concentrated layer at the top or bottom of the emulsion."
+    "question": "Fixed oils and fats are chemically composed of esters of long-chain fatty acids with",
+    "options": ["Methanol", "Ethanol", "Glycerol", "Propylene glycol"],
+    "correct_answer": "Glycerol",
+    "explanation": "Fixed oils and fats are triglycerides, which are structurally defined as tri-esters formed between the trihydric alcohol glycerol and three long-chain fatty acid molecules."
   },
   {
     "id": 29,
-    "question": "Drugs Inspector is appointed as per the provisions of",
-    "options": [
-      "Pharmacy Act 1948",
-      "Drugs and Cosmetics Act 1945",
-      "Drugs Inspector Act 1940",
-      "Narcotic and Psychotropic Substances Act 1985"
-    ],
-    "correct_answer": "Drugs and Cosmetics Act 1945",
-    "explanation": "Drug Inspectors are appointed under Section 21 of the Drugs and Cosmetics Act (often referred along with its rules finalized in 1945) by central or state governments."
+    "question": "Ergot is a crude drug classified structurally as a dried",
+    "options": ["Sclerotium", "Rhizome", "Seed", "Fruit"],
+    "correct_answer": "Sclerotium",
+    "explanation": "Ergot is the dried sclerotium of the fungus Claviceps purpurea, which develops within the ovary of rye plants (*Secale cereale*)."
   },
   {
     "id": 30,
-    "question": "Presence of lignified trichomes is the characteristic microscopic feature of",
-    "options": ["Nux-vomica", "Digitalis", "Datura", "Cinchona"],
-    "correct_answer": "Nux-vomica",
-    "explanation": "Nux-vomica seeds (Strychnos nux-vomica) uniquely feature abundant, closely arranged, thick-walled, lignified clothing trichomes covering their epidermal surface."
+    "question": "The presence of a purine nucleus is characteristic of which compound?",
+    "options": ["Caffeine", "Atropine", "Quinine", "Nicotine"],
+    "correct_answer": "Caffeine",
+    "explanation": "Caffeine (1,3,7-trimethylxanthine) is a xanthine alkaloid that contains a fused pyrimidine-imidazole ring system, defining it as a purine derivative."
   },
   {
     "id": 31,
-    "question": "An example for an anthracene glycoside",
-    "options": ["Purpurea glycoside", "Diosgenin", "Cantharidin", "Sennoside"],
-    "correct_answer": "Sennoside",
-    "explanation": "Sennosides (found in Senna leaves) are well-known anthraquinone/anthracene glycosides used primarily as stimulant laxatives."
+    "question": "The fundamental unit of data storage in a computer's memory is a/an",
+    "options": ["Bit", "Byte", "Pixel", "Algorithm"],
+    "correct_answer": "Byte",
+    "explanation": "While a bit is the smallest binary digit (0 or 1), a 'Byte' (consisting of 8 bits) is traditionally recognized as the fundamental addressable unit of data storage in computer memory architectures."
   },
   {
     "id": 32,
-    "question": "Hydrogen Peroxide IP used as antiseptic contains",
-    "options": ["100% w/v of Hydrogen peroxide", "25% w/v of Hydrogen Peroxide", "6% w/v of Hydrogen Peroxide", "27% w/v of Hydrogen Peroxide"],
-    "correct_answer": "6% w/v of Hydrogen Peroxide",
-    "explanation": "Hydrogen Peroxide Solution IP (commonly called 20-volume hydrogen peroxide) contains roughly 6% w/v of H2O2."
+    "question": "The dynamic data structure that operates on a 'Last-In, First-Out' (LIFO) access pattern is a",
+    "options": ["Queue", "Stack", "Linked List", "Tree"],
+    "correct_answer": "Stack",
+    "explanation": "A stack is a linear data structure that follows the LIFO (Last-In, First-Out) principle, where insertions and deletions take place at the same end, called the top."
   },
   {
     "id": 33,
-    "question": "The agent used as a radio-opaque contrast medium:",
-    "options": ["Radioactive Sodium Iodide", "Colloidal Gold Injection", "Barium Sulphate", "Sodium Iodo hippurate"],
-    "correct_answer": "Barium Sulphate",
-    "explanation": "Barium sulphate is an insoluble, heavy metal compound widely used as a radio-opaque contrast agent for X-ray imaging of the gastrointestinal tract (Barium meal)."
+    "question": "Which of the following functions as an output device for a computer system?",
+    "options": ["Keyboard", "Mouse", "Monitor", "Scanner"],
+    "correct_answer": "Monitor",
+    "explanation": "A monitor is an electronic output device that displays video, graphics, and text processed by the computer's graphics card, whereas keyboards, mice, and scanners are input devices."
   },
   {
     "id": 34,
-    "question": "When an hypotonic solution is injected into blood stream, causes",
-    "options": ["Haemolysis", "Shrinkage of blood cells", "Sclerosis of veins", "No characteristic change"],
-    "correct_answer": "Haemolysis",
-    "explanation": "An hypotonic solution has lower osmotic pressure than intracellular fluid. Water diffuses into red blood cells via osmosis, causing them to swell and burst (haemolysis)."
+    "question": "RAM is classified as what type of memory storage?",
+    "options": ["Volatile and permanent", "Volatile and temporary", "Non-volatile and temporary", "Non-volatile and permanent"],
+    "correct_answer": "Volatile and temporary",
+    "explanation": "Random Access Memory (RAM) is volatile, temporary memory. It requires continuous electrical power to retain data; turning off the computer clears all contents stored within it."
   },
   {
     "id": 35,
-    "question": "Sodium lauryl Sulphate is",
-    "options": ["Cationic surface active agents", "Ampholytic surface active agents", "Nonionic surface active agents", "Anionic surface active agents"],
-    "correct_answer": "Anionic surface active agents",
-    "explanation": "Sodium Lauryl Sulphate (SLS) is a classic anionic surfactant containing a hydrophilic sulphate head group carrying a negative charge."
+    "question": "A network topology where all computational nodes are connected directly to a central hub is a",
+    "options": ["Bus topology", "Ring topology", "Star topology", "Mesh topology"],
+    "correct_answer": "Star topology",
+    "explanation": "In a star network topology, each individual network host or node is connected directly to a central hub, switch, or router via dedicated communication lines."
   },
   {
     "id": 36,
-    "question": "A toxoid vaccine is:",
-    "options": ["Killed bacterial suspension", "Live bacterial suspension", "Live viral Vaccine", "Toxins that have been incubated with formalin"],
-    "correct_answer": "Toxins that have been incubated with formalin",
-    "explanation": "Toxoids are bacterial exotoxins whose toxicity has been inactivated by chemical treatment (e.g., formalin/formaldehyde) while retaining their immunogenicity."
+    "question": "The core software component that directly interfaces with the computer hardware and manages system resources is the",
+    "options": ["Compiler", "Kernel", "Application", "Utility software"],
+    "correct_answer": "Kernel",
+    "explanation": "The kernel is the central, essential core component of an Operating System (OS). It exercises absolute control over everything in the system and directly bridges application software to hardware processing."
   },
   {
     "id": 37,
-    "question": "0.1gms contains:",
-    "options": ["1000 mg", "100 mg", "10 mg", "1 mg"],
-    "correct_answer": "100 mg",
-    "explanation": "Since 1 gram = 1000 milligrams, 0.1 gram = 0.1 * 1000 = 100 mg."
+    "question": "The primary function of a network router is to",
+    "options": ["Forward data packets between different networks", "Store database backups", "Compile source code files", "Perform floating-point calculations"],
+    "correct_answer": "Forward data packets between different networks",
+    "explanation": "A router is a specialized networking layer device that analyzes destination IP paths to select optimal routes and forward data packets onward across interconnected computer networks."
   },
   {
     "id": 38,
-    "question": "Volume of 95% alcohol required to prepare 500 ml of 20% alcohol is:",
-    "options": ["80 ml", "50 ml", "105 ml", "150 ml"],
-    "correct_answer": "105 ml",
-    "explanation": "Using the equation C1*V1 = C2*V2: 95% * V1 = 20% * 500 ml -> V1 = 10000 / 95 = 105.26 ml, rounded to 105 ml."
+    "question": "Which protocol is universally utilized to secure communication sessions over the World Wide Web?",
+    "options": ["FTP", "SMTP", "HTTP", "HTTPS"],
+    "correct_answer": "HTTPS",
+    "explanation": "Hypertext Transfer Protocol Secure (HTTPS) uses Transport Layer Security (TLS/SSL) encryption to secure communication and protect data integrity over the internet."
   },
   {
     "id": 39,
-    "question": "Which among the following is a blood coagulation factor:",
-    "options": ["Sodium", "Calcium", "Potassium", "Manganese"],
-    "correct_answer": "Calcium",
-    "explanation": "Calcium ions represent Coagulation Factor IV, which is essential for several steps of both the intrinsic and extrinsic blood clotting pathways."
+    "question": "The primary role of a compiler in software development is to",
+    "options": ["Execute high-level source code scripts directly", "Translate source code into lower-level machine language", "Manage local area network traffic patterns", "Defragment physical hard drive storage sectors"],
+    "correct_answer": "Translate source code into lower-level machine language",
+    "explanation": "A compiler is a specialized translation program that converts an entire program written in a high-level source programming language into low-level machine code or binary instructions that a CPU can execute."
   },
   {
     "id": 40,
-    "question": "An example for a drug that undergoes extensive first pass metabolism:",
-    "options": ["Testosterone", "Phenobarbitone", "Tolbutamide", "Theophylline"],
-    "correct_answer": "Testosterone",
-    "explanation": "Testosterone undergoes massive hepatic degradation during its first pass through the liver, making oral bioavailability extremely low and necessitating alternative administration routes."
+    "question": "Which language is universally utilized to structure and query relational databases?",
+    "options": ["HTML", "SQL", "Python", "C++"],
+    "correct_answer": "SQL",
+    "explanation": "Structured Query Language (SQL) is the global standard programming language used to manage, manipulate, query, and maintain structured data stored within relational database management systems (RDBMS)."
   },
   {
     "id": 41,
-    "question": "Bacillus Calmette Guerin Vaccine is",
-    "options": [
-      "Suspension of living cells of a strain of Mycobacterium tuberculosis",
-      "Suspension of living cells of a strain of Bordetella pertusis",
-      "Suspension of living cells of a strain of Salmonella typhi",
-      "Suspension of living cells of a strain of Vibrio cholerae"
-    ],
-    "correct_answer": "Suspension of living cells of a strain of Mycobacterium tuberculosis",
-    "explanation": "BCG vaccine contains live attenuated strains derived from Mycobacterium bovis (closely matching M. tuberculosis) used to provide protection against tuberculosis."
+    "question": "The operational framework used to manage and document medications across hospital departments is a/an",
+    "options": ["Laboratory Information System", "Pharmacy Information System", "Radiology Information System", "Nursing Information System"],
+    "correct_answer": "Pharmacy Information System",
+    "explanation": "A Pharmacy Information System (PIS) is a dedicated digital healthcare framework designed to manage drug inventories, track compounding, review clinical interactions, and safely dispense patient prescriptions."
   },
   {
     "id": 42,
-    "question": "The toxic protein present in castor oil is",
-    "options": ["Ricinoleic acid", "Ricin", "Isoricinoleic acid", "Linoleic acid"],
-    "correct_answer": "Ricin",
-    "explanation": "Ricin is a highly potent, toxic ribosomal-inactivating plant glycoprotein found natively in the seeds of the castor oil plant (Ricinus communis)."
+    "question": "What standard system is utilized in clinical settings to prevent medication mix-ups for look-alike drug names?",
+    "options": ["Barcoding labels", "Tall Man lettering", "Automated dispensing cabinets", "Double locks system"],
+    "correct_answer": "Tall Man lettering",
+    "explanation": "Tall Man lettering uses mixed-case lettering (e.g., ePHEDrine vs. ePHESTine) to visually emphasize the structural differences in look-alike, sound-alike (LASA) drug names to prevent selection errors."
   },
   {
     "id": 43,
-    "question": "Calamine IP is",
-    "options": ["Aluminium silicate with ferric oxide", "Magnesium silicate with ferric oxide", "Calcium oxide with ferric oxide", "Zinc oxde with ferric oxide"],
-    "correct_answer": "Zinc oxde with ferric oxide",
-    "explanation": "Calamine IP consists mostly of Zinc Oxide (ZnO) with a small proportion (about 0.5%) of ferric oxide (Fe2O3), which lends the powder its characteristic pink color."
+    "question": "The core documentation component detailing a patient's entire medical and clinical history within an institution is the",
+    "options": ["Electronic Health Record (EHR)", "Master Patient Index", "Clinical Decision Support System", "Enterprise Resource Planning"],
+    "correct_answer": "Electronic Health Record (EHR)",
+    "explanation": "The Electronic Health Record (EHR) is a comprehensive, digital record of a patient's long-term medical history, diagnoses, treatments, and immunization dates across clinical providers."
   },
   {
     "id": 44,
-    "question": "Which among the following statement is false with respect to NaCl Injection I P",
-    "options": [
-      "Contains 0.9% w/v sterile solution of Sodium Chloride",
-      "pH of the solution is between 4.5 & 7.0",
-      "Contains added antimicrobial agents or preservatives",
-      "Contains approximately 150 mmol of Sodium ions"
-    ],
-    "correct_answer": "Contains added antimicrobial agents or preservatives",
-    "explanation": "Intravenous normal saline infusions must be preservative-free to avoid systemic chemical toxicity when large volumes are administered."
+    "question": "A digital tool integrated into healthcare systems to warn clinicians about potentially dangerous drug-drug interactions is a/an",
+    "options": ["Inventory Control Module", "Clinical Decision Support System (CDSS)", "Billing Management System", "PACS Framework"],
+    "correct_answer": "Clinical Decision Support System (CDSS)",
+    "explanation": "A Clinical Decision Support System (CDSS) provides clinicians with real-time, evidence-based alerts and guidance, flag checking for dangerous drug interactions, allergy cross-reactivity, and dosing limits."
   },
   {
     "id": 45,
-    "question": "Which one of the following is used as an antimicrobial preservative:",
-    "options": ["Propylene glycol", "Procaine hydrochloride", "Propyl hydroxy benzoate", "Sodium hydrogen carbonate"],
-    "correct_answer": "Propyl hydroxy benzoate",
-    "explanation": "Propyl hydroxy benzoate (Propylparaben) is commonly utilized as an antimicrobial preservative across pharmaceuticals, cosmetics, and food products."
+    "question": "Which unique code identifier is applied to pharmaceutical packages to facilitate automated inventory tracking and verification?",
+    "options": ["National Drug Code (NDC)", "Bar Code / QR Code", "Social Security Identifier", "ICD-10 Diagnostic Code"],
+    "correct_answer": "Bar Code / QR Code",
+    "explanation": "Barcodes and Quick Response (QR) codes are printed on pharmaceutical packaging to allow linear or optical laser scanners to instantly verify lot numbers, expirations, and tracking datasets."
   },
   {
     "id": 46,
-    "question": "Cotrimoxazole tablet contains:",
-    "options": [
-      "5 parts of Cortisone acetate and 1 parts of trimethoprim",
-      "5 parts of Sulphamethoxaole and 1 parts of trimethoprim",
-      "5 parts of Sulphasalazine and 1 parts of trimethoprim",
-      "5 parts of Cloxacillin and 1 parts of trimethoprim"
-    ],
-    "correct_answer": "5 parts of Sulphamethoxaole and 1 parts of trimethoprim",
-    "explanation": "Cotrimoxazole is a synergistic fixed-dose combination combining Sulphamethoxazole and Trimethoprim in a strict 5:1 fixed structural ratio."
+    "question": "The legal and regulatory framework in India governing the quality, manufacture, distribution, and import of pharmaceuticals is the",
+    "options": ["Pharmacy Act", "Drugs and Cosmetics Act", "Medicinal and Toilet Preparations Act", "Narcotic Drugs and Psychotropic Substances Act"],
+    "correct_answer": "Drugs and Cosmetics Act",
+    "explanation": "The Drugs and Cosmetics Act, 1940 (along with its Rules, 1945) is the primary legislation in India that regulates the import, manufacture, distribution, and sale of drugs, cosmetics, and medical devices."
   },
   {
     "id": 47,
-    "question": "Which among the following is used as a diuretic:",
-    "options": ["Tribulus terrestris", "Claviceps purpurea", "Cyamopsis tetragonolobus", "Commiphora molmol"],
-    "correct_answer": "Tribulus terrestris",
-    "explanation": "Tribulus terrestris (Gokhru) is well established in traditional medicine systems as a natural diuretic and urinary tract support herb."
+    "question": "The operational rules governing the execution and monitoring of human clinical drug trials globally are consolidated under",
+    "options": ["Good Laboratory Practices (GLP)", "Good Manufacturing Practices (GMP)", "Good Clinical Practices (GCP)", "Good Agricultural Practices (GAP)"],
+    "correct_answer": "Good Clinical Practices (GCP)",
+    "explanation": "Good Clinical Practice (GCP) is an international ethical and quality standard for designing, conducting, monitoring, auditing, recording, and reporting clinical trials that involve human subjects."
   },
   {
     "id": 48,
-    "question": "Potassium permanganate is an example for:",
-    "options": ["acidifying agent", "alkalising agent", "reducing agent", "oxidising agent"],
-    "correct_answer": "oxidising agent",
-    "explanation": "Potassium permanganate (KMnO4) is a highly powerful oxidizing chemical agent widely deployed topically for its antimicrobial and astringent actions."
+    "question": "The primary purpose of Phase I clinical trials is to evaluate a drug's",
+    "options": ["Therapeutic efficacy", "Optimal marketing strategy", "Safety, tolerability, and pharmacokinetics", "Long-term epidemiological patterns"],
+    "correct_answer": "Safety, tolerability, and pharmacokinetics",
+    "explanation": "Phase I clinical trials introduce an investigational new drug to a small cohort of healthy human volunteers (typically 20-80) to primarily assess safety, dosing limits, tolerability, and pharmacokinetic profiles."
   },
   {
     "id": 49,
-    "question": "Lugols Solution is:",
-    "options": [
-      "2.5%w/v of Iodine and 2.5% w/v of potassium iodide in water",
-      "10.0%w/v of Iodine and 6.0% w/v pf potassium iodide in water",
-      "5.0%w/v of Iodine and 10.0% w/v of potassium iodide in water",
-      "2.0% w/v of Iodine and 2.4 % w/v of Sodium iodide in water"
-    ],
-    "correct_answer": "5.0%w/v of Iodine and 10.0% w/v of potassium iodide in water",
-    "explanation": "Lugol's iodine solution is an aqueous pharmaceutical solution containing 5% w/v elemental iodine complexed with 10% w/v potassium iodide."
+    "question": "The systematic science of identifying, evaluating, tracking, and preventing adverse events associated with marketed pharmaceutical products is",
+    "options": ["Pharmacovigilance", "Pharmacoepidemiology", "Pharmacoeconomics", "Toxicogenomics"],
+    "correct_answer": "Pharmacovigilance",
+    "explanation": "Pharmacovigilance (PV) is defined as the science and activities relating to the detection, assessment, understanding, and prevention of adverse effects or any other drug-related problems."
   },
   {
     "id": 50,
-    "question": "Ammonium Chloride is used as:",
-    "options": ["Alkalising agent", "Astringent", "Expectorant", "All the above"],
-    "correct_answer": "Expectorant",
-    "explanation": "Ammonium chloride acts as a reflex expectorant by irritating the gastric mucosa, which reflexively stimulates respiratory tract fluid secretion."
+    "question": "Which mathematical validation model evaluates the financial cost of a pharmaceutical intervention relative to the clinical outcome measured in natural health units?",
+    "options": ["Cost-Benefit Analysis", "Cost-Effectiveness Analysis", "Cost-Utility Analysis", "Cost-Minimization Analysis"],
+    "correct_answer": "Cost-Effectiveness Analysis",
+    "explanation": "Cost-Effectiveness Analysis (CEA) compares the financial expenditures of alternative health strategies against clinical outcomes expressed in natural health units (e.g., blood pressure reduced in mmHg, lives saved)."
   },
   {
     "id": 51,
-    "question": "An antidote which can be used in cyanide poisoning:",
-    "options": ["Sodium bicarbonate", "Sodium nitrite", "Dimercaprol", "Sodium bi sulphite"],
-    "correct_answer": "Sodium nitrite",
-    "explanation": "Sodium nitrite is administered to convert hemoglobin into methemoglobin, which binds securely with cyanide ions to shield cytochrome oxidase enzymes."
+    "question": "The dynamic process by which a corporate pharmacy expands its operations vertically or horizontally to enter new therapeutic spaces is termed",
+    "options": ["Market penetration", "Diversification", "Product differentiation", "Market segmentation"],
+    "correct_answer": "Diversification",
+    "explanation": "Diversification involves a business introducing entirely new products into completely new market areas to expand revenue channels and minimize operational vulnerabilities."
   },
   {
     "id": 52,
-    "question": "Colloidal dispersion of liquids or solids in gases are:",
-    "options": ["Aerosols", "Emulsion", "Creams", "Suspensions"],
-    "correct_answer": "Aerosols",
-    "explanation": "An aerosol is defined structurally as a colloidal system in which liquid droplets or fine solid particles are suspended uniformly within a gaseous medium."
+    "question": "A formal summary of an organization's long-term business goals, target audience, and operational roadmap is detailed within a/an",
+    "options": ["Financial balance sheet", "Business plan", "Organizational chart", "Standard Operating Procedure"],
+    "correct_answer": "Business plan",
+    "explanation": "A business plan is a formal document detailing a company's goals, market analysis, financial projections, operational workflows, and strategic plans for growth."
   },
   {
     "id": 53,
-    "question": "An example for a drug with anti-hypertensive action",
-    "options": ["Rhubarb", "Vasaka", "Liquorice", "Rauwolfia"],
-    "correct_answer": "Rauwolfia",
-    "explanation": "Rauwolfia (Rauvolfia serpentina) contains reserpine, an alkaloid that depletes vesicular monoamines, producing strong antihypertensive properties."
+    "question": "The strategic layout process that groups products by therapeutic class within a pharmacy to optimize workflow and safety is part of",
+    "options": ["Merchandising and Layout Design", "Financial auditing", "Human resource vetting", "Regulatory compliance protocols"],
+    "correct_answer": "Merchandising and Layout Design",
+    "explanation": "Pharmacy layout and merchandising design optimizes floor plans to arrange drug inventories logically (e.g., therapeutic categories), which improves dispensing workflow, keeps look-alike drugs apart, and manages customer flow."
   },
   {
     "id": 54,
-    "question": "Restricted licences in Forms 20-A and 21-A are issued for:",
-    "options": [
-      "Narcotic and Psychotropic substances",
-      "Pethidine and related drugs",
-      "wholesale dealing of drugs which does not require the supervision of a registered pharmacist",
-      "drugs specified in Schedule X"
-    ],
-    "correct_answer": "wholesale dealing of drugs which does not require the supervision of a registered pharmacist",
-    "explanation": "Forms 20-A and 21-A represent restricted licenses granted for retail or wholesale distributions that bypass full-time registered pharmacist mandates."
+    "question": "The quantitative business system used to calculate the time required for a pharmacy's cumulative revenue to equal its initial financial expenditure is the",
+    "options": ["Return on Investment (ROI)", "Break-even analysis", "Payback period", "Net Present Value (NPV)"],
+    "correct_answer": "Payback period",
+    "explanation": "The payback period is the exact duration of time required for an investment to generate cash flows sufficient to recover its initial cash outlay."
   },
   {
     "id": 55,
-    "question": "The Schedule in Drugs and Cosmetics Act which specifies that drugs shall not be sold by retail except on and in accordance with the prescription of a Registered Medical Practitioner:",
-    "options": ["Schedule K", "Schedule G", "Schedule J", "Schedule H"],
-    "correct_answer": "Schedule H",
-    "explanation": "Schedule H handles prescription-only compounds requiring structured handling under authorized Medical practitioner guidance."
+    "question": "Which financial accounting ledger documents a pharmacy's absolute economic value by listing assets, liabilities, and equity at a specific point in time?",
+    "options": ["Income statement", "Cash flow statement", "Balance sheet", "General journal"],
+    "correct_answer": "Balance sheet",
+    "explanation": "A balance sheet is a core financial statement that summarizes a company's assets, liabilities, and shareholders' equity at a specific moment in time, following the accounting equation: Assets = Liabilities + Equity."
   },
   {
     "id": 56,
-    "question": "As per Drugs and Cosmetics Act 1945, the term 'Drugstore' refers to",
-    "options": [
-      "Licenses where the service of registered pharmacist is employed but donot maintain a pharmacy",
-      "Licenses who employ the service of registered pharmacist and maintain a pharmacy for compounding against prescription",
-      "Licenses where drugs are temporarily stored",
-      "Licenses where service of a qualified person is not required"
-    ],
-    "correct_answer": "Licenses where service of a qualified person is not required",
-    "explanation": "Historically, under the Act's definitions, a 'Drugstore' handles pre-packaged pharmaceuticals and does not strictly demand an active pharmacist setup for compound mixes."
+    "question": "The primary mechanism of action of non-steroidal anti-inflammatory drugs (NSAIDs) is the inhibition of which enzyme?",
+    "options": ["Lipoxygenase", "Cyclooxygenase", "Phospholipase A2", "Xanthine oxidase"],
+    "correct_answer": "Cyclooxygenase",
+    "explanation": "NSAIDs work by inhibiting the cyclooxygenase (COX-1 and/or COX-2) enzymes. This blocks the conversion of arachidonic acid into pro-inflammatory prostaglandins, prostacyclins, and thromboxanes."
   },
   {
     "id": 57,
-    "question": "Which among the following is a prodrug:",
-    "options": ["Levodopa", "Indomethacin", "Paracetamol", "Diphenhydramine"],
-    "correct_answer": "Levodopa",
-    "explanation": "Levodopa is an inactive precursor that crosses the blood-brain barrier and undergoes enzymatic conversion into active dopamine via DOPA decarboxylase."
+    "question": "Which of the following is a selective COX-2 inhibitor?",
+    "options": ["Ibuprofen", "Indomethacin", "Celecoxib", "Naproxen"],
+    "correct_answer": "Celecoxib",
+    "explanation": "Celecoxib is a diaryl-substituted pyrazole derivative that selectively inhibits the cyclooxygenase-2 (COX-2) enzyme, sparing the gastroprotective COX-1 isoform to minimize gastric ulcer risks."
   },
   {
     "id": 58,
-    "question": "Leucovorin rescue is given to reduce the toxic effects of",
-    "options": ["Methotrexate", "Cyclophosphamide", "Melphalan", "Chlorambucil"],
-    "correct_answer": "Methotrexate",
-    "explanation": "Leucovorin (folinic acid) acts as a rescue therapy by bypassing dihydrofolate reductase inhibition, preserving healthy cells from Methotrexate toxicity."
+    "question": "The standard therapeutic antidote administered to counteract an acute overdose of paracetamol is",
+    "options": ["N-acetylcysteine", "Naloxone", "Flumazenil", "Atropine sulphate"],
+    "correct_answer": "N-acetylcysteine",
+    "explanation": "Paracetamol toxicity results from the accumulation of the reactive metabolite NAPQI, which depletes glutathione reserves. N-acetylcysteine (NAC) acts as a precursor that restores glutathione levels and directly detoxifies NAPQI."
   },
   {
     "id": 59,
-    "question": "The antibiotic that acts by inhibiting bacterial protein synthesis by binding to the 30s ribosomal subunits:",
-    "options": ["Chloramphenicol", "Doxycyclin", "Azithromycin", "Vancomycin"],
-    "correct_answer": "Doxycyclin",
-    "explanation": "Doxycycline is a tetracyclic antibiotic that targets the bacterial 30S ribosomal unit, blocking aminoacyl-tRNA attachment to stop protein chains."
+    "question": "Which drug is classified as a gold standard xanthine oxidase inhibitor used for chronic management of gout?",
+    "options": ["Probenecid", "Allopurinol", "Colchicine", "Sulfinpyrazone"],
+    "correct_answer": "Allopurinol",
+    "explanation": "Allopurinol is a purine analog that competitively inhibits xanthine oxidase, the enzyme responsible for converting hypoxanthine to xanthine, and xanthine to uric acid, thereby lowering serum uric acid levels."
   },
   {
     "id": 60,
-    "question": "Diethyl carbamazine is the drug of choice in the treatment of:",
-    "options": ["Epilepsy", "Filarial infection", "Hookworm infestation", "Malaria"],
-    "correct_answer": "Filarial infection",
-    "explanation": "Diethylcarbamazine (DEC) serves as the primary standard anti-helminthic therapeutic weapon for treating lymphatic filariasis."
+    "question": "The primary clinical toxicity that restricts the prolonged therapeutic application of classic NSAIDs is",
+    "options": ["Hepatotoxicity", "Gastrointestinal ulceration and bleeding", "Ototoxicity", "Pulmonary fibrosis"],
+    "correct_answer": "Gastrointestinal ulceration and bleeding",
+    "explanation": "Non-selective NSAIDs block the COX-1 enzyme, which normally synthesizes cytoprotective prostaglandins (PGI2, PGE2) in the gastric mucosa. This inhibition can lead to gastric mucosal erosion, ulceration, and occult bleeding."
   },
   {
     "id": 61,
-    "question": "Organophosphorous poisoning is treated with",
-    "options": ["Acetylcholine", "Atropine", "Pentazocine", "Methacholine"],
-    "correct_answer": "Atropine",
-    "explanation": "Atropine is a powerful competitive muscarinic antagonist used to counteract toxic life-threatening cholinergic excesses seen in organophosphate exposures."
+    "question": "The primary therapeutic purpose of the procurement step in hospital pharmacy management is to",
+    "options": ["Acquire safe, high-quality drugs at optimal prices", "Dispense medications to outpatients", "Audit standard clinical trial protocols", "Verify drug-drug interactions manually"],
+    "correct_answer": "Acquire safe, high-quality drugs at optimal prices",
+    "explanation": "Procurement is the operational supply chain phase dedicated to sourcing and purchasing verified, high-quality pharmaceuticals and medical hardware from approved manufacturers while maintaining cost efficiency."
   },
   {
     "id": 62,
-    "question": "Benzodiazepine receptor antagonist:",
-    "options": ["Flumazenil", "Atropine", "Pentazocine", "Phentolamine"],
-    "correct_answer": "Flumazenil",
-    "explanation": "Flumazenil is a specific competitive antagonist at the benzodiazepine binding site on the GABA-A receptor complex, reversing sedation or overdoses."
+    "question": "The core reference source universally utilized by a Hospital Pharmacy Committee to establish the approved list of available medications within an institution is the",
+    "options": ["National Formulary", "Hospital Formulary", "Pharmacopoeia", "MIMS Directory"],
+    "correct_answer": "Hospital Formulary",
+    "explanation": "A Hospital Formulary is a continually revised, institution-specific document that details the complete directory of clinical pharmaceuticals, combinations, and medical supplies approved for use by its medical staff."
   },
   {
     "id": 63,
-    "question": "Diabetes insipidus is due to deficiency of :",
-    "options": ["Oxytocin", "Insulin", "Vasopressin", "Aldosterone"],
-    "correct_answer": "Vasopressin",
-    "explanation": "Central diabetes insipidus results directly from insufficient secretion or production of Vasopressin (Antidiuretic Hormone / ADH)."
+    "question": "The strategic system utilized to categorize hospital drug inventories based on structural consumption values is called",
+    "options": ["VED analysis", "ABC analysis", "EOQ calculation", "FIFO configuration"],
+    "correct_answer": "ABC analysis",
+    "explanation": "ABC inventory analysis classifies items based on financial consumption value: 'A' items represent high value (70-80% budget, low volume), 'B' items are moderate value, and 'C' items are low value (high volume, low budget)."
   },
   {
     "id": 64,
-    "question": "Epsom Salt is",
-    "options": ["Copper Sulphate", "Magnesium Sulphate", "Ferrous Sulphate", "Calcium Sulphate"],
-    "correct_answer": "Magnesium Sulphate",
-    "explanation": "Epsom salt is the common name designated for magnesium sulphate heptahydrate (MgSO4 ¡¤ 7H2O)."
+    "question": "Which structural distribution system delivers pre-packaged, individualized patient medication sets directly to nursing stations every 24 hours?",
+    "options": ["Floor stock system", "Individual prescription order system", "Unit dose dispensing system", "Ward automation cabinets"],
+    "correct_answer": "Unit dose dispensing system",
+    "explanation": "The unit-dose dispensing system is a highly secure distribution protocol where single, clear, pre-labeled, individualized doses of medications are prepared and transferred to patient care units daily."
   },
   {
     "id": 65,
-    "question": "In combination antacids, Magnesium salts are added:",
-    "options": [
-      "for immediate onset of action",
-      "to decrease the production of acid in GIT",
-      "to enhance taste and appearance",
-      "for laxative action"
-    ],
-    "correct_answer": "for laxative action",
-    "explanation": "Magnesium antacids have laxative actions that effectively balance the constipating tendencies of aluminum or calcium antacids when paired together."
+    "question": "The analytical inventory model designed to identify the exact order quantity that minimizes both total ordering and holding costs is the",
+    "options": ["Economic Order Quantity (EOQ)", "Safety Stock Threshold", "Reorder Point Formula", "Lead Time Matrix"],
+    "correct_answer": "Economic Order Quantity (EOQ)",
+    "explanation": "The Economic Order Quantity (EOQ) is a mathematical inventory model that determines the optimal purchase order size to minimize the combined expenses of ordering fees and warehouse holding costs."
   },
   {
     "id": 66,
-    "question": "Directly observed treatment, Short course (DOTS) refers to:",
-    "options": [
-      "AIDS control strategy of Govt of India",
-      "Strategic action plan for Malarial control in India",
-      "Tuberculosis control strategy, recommended by WHO",
-      "part of National Filaria control program"
-    ],
-    "correct_answer": "Tuberculosis control strategy, recommended by WHO",
-    "explanation": "DOTS is the globally recognized foundational public health platform recommended by WHO to ensure compliance and track tuberculosis eradication steps."
+    "question": "The critical step in prescription handling that requires checking the identity of the patient and confirming complete therapeutic compatibility is",
+    "options": ["Compounding", "Validation and Screening", "Labeling", "Sourcing"],
+    "correct_answer": "Validation and Screening",
+    "explanation": "Prescription validation and screening require a registered pharmacist to review the patient's identity and evaluate the order for clinical safety, accurate dosing limits, and potential drug interactions before compounding or dispensing."
   },
   {
     "id": 67,
-    "question": "An Adverse effect of Clozapine",
-    "options": ["Agranulocytosis", "Nephrotoxicity", "Hepatotoxicity", "Respiratory depression"],
-    "correct_answer": "Agranulocytosis",
-    "explanation": "Clozapine can induce dangerous bone marrow suppression leading to severe agranulocytosis, requiring intensive regular white blood cell count monitoring."
+    "question": "The universal operational rule applied to prescription inventory storage to prevent drug expiration losses is",
+    "options": ["First-In, First-Out (FIFO)", "Last-In, First-Out (LIFO)", "Random batch storage", "High-cost first positioning"],
+    "correct_answer": "First-In, First-Out (FIFO)",
+    "explanation": "First-In, First-Out (FIFO), along with First-Expired, First-Out (FEFO), ensures that older stocks or items nearing their expiration dates are positioned at the front of shelves to be dispensed first, reducing waste from expired inventory."
   },
   {
     "id": 68,
-    "question": "Antixerophthalmic vitamin is",
-    "options": ["Vitamin E", "Vitamin D", "Vitamin B", "Vitamin A"],
-    "correct_answer": "Vitamin A",
-    "explanation": "Vitamin A is widely designated as the antixerophthalmic factor due to its essential clinical role in preventing dry eye conditions and night blindness."
+    "question": "Which of the following represents a structural core component of a valid prescription layout?",
+    "options": ["The financial payment transaction code", "The Superscription containing the Rx symbol", "The regional logistics carrier identifier", "The hospital's inventory classification number"],
+    "correct_answer": "The Superscription containing the Rx symbol",
+    "explanation": "A standard prescription is divided into specific structural sections: Superscription (the 'Rx' symbol meaning 'take thou'), Inscription (core ingredients), Subscription (directions to the pharmacist), and Signatura (instructions to the patient)."
   },
   {
     "id": 69,
-    "question": "Lanolin is",
-    "options": ["Beeswax", "Woolfat", "Paraffin wax", "Borax"],
-    "correct_answer": "Woolfat",
-    "explanation": "Lanolin is the purified, fat-like substance obtained from the wool of sheep (Ovis aries), widely applied as an emollient base."
+    "question": "The primary therapeutic clinical purpose of implementing patient medication counseling during drug dispensing is to",
+    "options": ["Accelerate the physical movement of the pharmacy queue", "Improve patient treatment compliance and safety", "Reduce the financial overhead of drug packaging", "Audit the internal hospital billing transactions"],
+    "correct_answer": "Improve patient treatment compliance and safety",
+    "explanation": "Patient medication counseling allows pharmacists to explicitly communicate clear instructions regarding dosing intervals, potential side effects, storage parameters, and dietary restrictions, which helps improve treatment compliance and prevent therapeutic errors."
   },
   {
     "id": 70,
-    "question": "Ratio of oil:water:gum for preparing an emulsion using volatile oil:",
-    "options": ["2:2:1", "4:2:1", "3:2:1", "1:1:2"],
-    "correct_answer": "2:2:1",
-    "explanation": "For manufacturing stable primary emulsions, fixed oils follow a 4:2:1 ratio, while volatile oils demand a specific 2:2:1 ratio."
+    "question": "The definitive clinical resource used to verify detailed information on drug stability, composition limits, and standard raw chemical purity controls in India is the",
+    "options": ["British National Formulary", "Indian Pharmacopoeia (IP)", "Martindale Directory", "Merck Manual"],
+    "correct_answer": "Indian Pharmacopoeia (IP)",
+    "explanation": "The Indian Pharmacopoeia (IP) is the official, legally recognized national compendium. It sets the legal standards for the identity, purity, and strength of drugs manufactured, distributed, and sold in India."
   },
   {
     "id": 71,
-    "question": "Pyridoxine is",
-    "options": ["Vitamin B 1", "Vitamin B 2", "Vitamin B 6", "Folic acid"],
-    "correct_answer": "Vitamin B 6",
-    "explanation": "Pyridoxine is the biochemical descriptive title assigned within water-soluble vitamin groups to Vitamin B6."
+    "question": "The systematic science that deals with the properties, mechanisms, sources, and detection of poisons is",
+    "options": ["Pharmacotherapy", "Toxicology", "Pathology", "Epidemiology"],
+    "correct_answer": "Toxicology",
+    "explanation": "Toxicology is the distinct scientific discipline concerned with studying the adverse effects of chemical agents, drugs, and physical factors on living organisms, including the mechanisms of poisoning and specific antidote protocols."
   },
   {
     "id": 72,
-    "question": "The latin term 'Oris' denotes",
-    "options": ["to mouth", "Ever hour", "when necessary", "at bed time"],
-    "correct_answer": "to mouth",
-    "explanation": "The Latin term 'os, oris' means mouth; in prescription nomenclature, it dictates routes targeting mouth tissue locations."
+    "question": "The structural classification of an antidote that works by directly altering the chemical structure of a toxic agent to neutralize it is a/an",
+    "options": ["Physical antidote", "Chemical antidote", "Physiological antidote", "Pharmacological antagonist"],
+    "correct_answer": "Chemical antidote",
+    "explanation": "Chemical antidotes interact directly with a poison to alter its chemical structure and render it inert (e.g., chelating agents like EDTA binding to heavy metals, or sodium thiosulfate neutralizing cyanide)."
   },
   {
     "id": 73,
-    "question": "Carbonic anhydrase inhibitor",
-    "options": ["Ethacrynic acid", "Chlorothiazide", "Acetazolamide", "Chlorothiazide"],
-    "correct_answer": "Acetazolamide",
-    "explanation": "Acetazolamide blocks carbonic anhydrase enzymes in proximal tubules, decreasing bicarbonate recovery and causing mild alkaline diuresis."
+    "question": "The universal mixture of activated charcoal, magnesium oxide, and tannic acid historically applied as a broad-spectrum emergency poison adsorbent is called the",
+    "options": ["Specific physiological antidote", "Universal antidote", "Chemical neutralizer paste", "BAL solution compound"],
+    "correct_answer": "Universal antidote",
+    "explanation": "The 'Universal Antidote' is a combination of activated charcoal (adsorbent), magnesium oxide (antacid/laxative), and tannic acid (precipitant), used historically when the specific nature of an ingested poison was unknown."
   },
   {
     "id": 74,
-    "question": "Which one among the following has a phenanthrene nucleus:",
-    "options": ["Pentazocine", "Trifluperazine", "Promethazine", "Morphine"],
-    "correct_answer": "Morphine",
-    "explanation": "Morphine consists structurally of a complex, distinct fused rings system featuring a partially hydrogenated phenanthrene core."
+    "question": "Which of the following clinical procedures is commonly performed to physically evacuate unabsorbed poisons from the stomach cavity?",
+    "options": ["Hemodialysis", "Gastric lavage", "Peritoneal dialysis", "Venesection"],
+    "correct_answer": "Gastric lavage",
+    "explanation": "Gastric lavage (commonly called stomach pumping) involves passing a specialized tube through the mouth or nose into the stomach to sequentially instill and aspirate fluids, helping physically remove unabsorbed poisons."
   },
   {
     "id": 75,
-    "question": "2 Acetoxy benzoic acid is:",
-    "options": ["Paraben", "Aspirin", "PABA", "Benzocaine"],
-    "correct_answer": "Aspirin",
-    "explanation": "Acetylsalicylic acid, widely known across commercial spaces as Aspirin, is chemically indexed as 2-acetoxybenzoic acid."
+    "question": "The physiological method utilized to accelerate the renal elimination of weak organic acids (such as phenobarbital) from systemic circulation is",
+    "options": ["Forced acid diuresis", "Forced alkaline diuresis", "Peritoneal dialysis", "Exchange transfusion"],
+    "correct_answer": "Forced alkaline diuresis",
+    "explanation": "Forced alkaline diuresis uses intravenous sodium bicarbonate to elevate urine pH. This ionizes weak acids like phenobarbital or salicylates, preventing their reabsorption across renal tubular membranes and accelerating their clearance via urine."
   },
   {
     "id": 76,
-    "question": "An agent used to delay the renal excretion of penicillins",
-    "options": ["Protamine sulphate", "Procaine", "Propylene glycol", "Probenecid"],
-    "correct_answer": "Probenecid",
-    "explanation": "Probenecid competitively inhibits renal organic anion transporters, lowering the secretion clearance of Penicillin to prolong its plasma life."
+    "question": "The specific chemical antidote administered to treat heavy metal poisoning caused by arsenic or mercury is",
+    "options": ["Deferoxamine", "Dimercaprol (British Anti-Lewisite)", "Naloxone", "Protamine sulfate"],
+    "correct_answer": "Dimercaprol (British Anti-Lewisite)",
+    "explanation": "Dimercaprol (BAL) is a chelating agent containing sulfhydryl groups. These groups compete with cellular enzymes to bind heavy metals like arsenic, mercury, and gold, forming stable, water-soluble complexes excreted by the kidneys."
   },
   {
     "id": 77,
-    "question": "An antidote for warfarin toxicity/overdose",
-    "options": ["Protamine", "Dimercaprol", "Penicillamine", "Vitamin K"],
-    "correct_answer": "Vitamin K",
-    "explanation": "Warfarin works by inhibiting Vitamin K epoxide reductase; administering therapeutic Vitamin K overrides this blocks to restore clotting factor synthesis."
+    "question": "Which physiological symptom is characteristic of an acute toxicity episode involving organophosphate insecticides?",
+    "options": ["Severe mydriasis", "Profuse salivation, lacrimation, urination, and diarrhea", "Extreme dryness of the mucosal membranes", "Marked tachycardia"],
+    "correct_answer": "Profuse salivation, lacrimation, urination, and diarrhea",
+    "explanation": "Organophosphates irreversibly inhibit acetylcholinesterase, leading to an accumulation of acetylcholine. This causes excessive cholinergic stimulation, characterized by the 'SLUDGE' syndrome (Salivation, Lacrimation, Urination, Defecation, Gastrointestinal motility, Emesis) along with miosis."
   },
   {
     "id": 78,
-    "question": "An ingredient of anticoagulant solution used for storage of whole blood",
-    "options": ["Anhydrous citric acid", "Anhydrous benzoic acid", "Anhydrous Tartaric acid", "Ascorbic acid"],
-    "correct_answer": "Anhydrous citric acid",
-    "explanation": "Citric acid formulations (e.g., ACD/CPD bags) act as vital anticoagulants for whole blood storage by chelating free calcium ions."
+    "question": "The specific competitive pharmacological antagonist administered to reverse central nervous system depression caused by a benzodiazepine overdose is",
+    "options": ["Naloxone", "Flumazenil", "Atropine", "Pralidoxime"],
+    "correct_answer": "Flumazenil",
+    "explanation": "Flumazenil is a specialized imidazobenzodiazepine derivative that acts as a competitive antagonist at the benzodiazepine binding site on the GABA-A receptor complex, reversing benzodiazepine-induced sedation."
   },
   {
     "id": 79,
-    "question": "Valproic acid is used as an",
-    "options": ["Analgesic", "Antiepileptic", "Anti-inflammatory", "Diuretic"],
-    "correct_answer": "Antiepileptic",
-    "explanation": "Valproic acid blocks voltage-gated sodium channels and elevates GABA concentrations, making it a versatile broad-spectrum antiepileptic."
+    "question": "The therapeutic drug of choice administered to treat acute lead poisoning (plumbism) is",
+    "options": ["Calcium disodium edetate (CaNa2EDTA)", "Deferoxamine", "N-acetylcysteine", "Amyl nitrite"],
+    "correct_answer": "Calcium disodium edetate (CaNa2EDTA)",
+    "explanation": "Calcium Disodium Edetate is a chelating agent that binds to lead ions, displacing its own calcium atom to form a stable, non-toxic cyclic chelate complex that is rapidly excreted in urine."
   },
   {
     "id": 80,
-    "question": "All the following General anaesthetics are administered intravenously except:",
-    "options": ["Ketamine", "Propofol", "Halothane", "Thiopentone Sodium"],
-    "correct_answer": "Halothane",
-    "explanation": "Halothane is a volatile halogenated hydrocarbon fluid administered exclusively via inhalation vaporizers into respiratory loops."
+    "question": "The primary clinical mechanism by which cyanide exerts its lethal toxicity is the absolute inhibition of",
+    "options": ["Acetylcholinesterase", "Cytochrome oxidase system in cellular respiration", "Sodium-potassium ATPase pump", "Cyclooxygenase pathways"],
+    "correct_answer": "Cytochrome oxidase system in cellular respiration",
+    "explanation": "Cyanide binds to the ferric (Fe3+) iron within cytochrome c oxidase (complex IV) in mitochondria. This halts the electron transport chain, blocking cellular aerobic respiration and causing rapid cytotoxic hypoxia."
   },
   {
     "id": 81,
-    "question": "Clavulanic acid is given along with amoxycillin to",
-    "options": ["decrease excretion", "avoid first pass metabolism", "prevent drug resistance", "enhance oral absorption"],
-    "correct_answer": "prevent drug resistance",
-    "explanation": "Clavulanic acid acts as a suicide inhibitor of beta-lactamase enzymes, safeguarding Amoxicillin from degradation and overcoming resistance pathways."
+    "question": "The clinical condition defined as an abnormal reduction in the absolute circular concentration of hemoglobin or red blood cells is",
+    "options": ["Leukopenia", "Thrombocytopenia", "Anemia", "Polycythemia"],
+    "correct_answer": "Anemia",
+    "explanation": "Anemia is a hematological disorder characterized by a decrease in the total number of erythrocytes (RBCs) or a subnormal concentration of hemoglobin, reducing the oxygen-carrying capacity of the blood."
   },
   {
     "id": 82,
-    "question": "Carbidopa is used for the treatment of parkinsonism because it",
-    "options": ["crosses blood brain barrier", "decrease monoamine oxidase", "inhibits L aminoacid decarboxylase", "a COMT inhibitor"],
-    "correct_answer": "inhibits L aminoacid decarboxylase",
-    "explanation": "Carbidopa is a peripheral aromatic L-amino acid decarboxylase inhibitor that does not cross the BBB, preventing peripheral conversion of Levodopa."
+    "question": "Which of the following values represents a standard, physiologically normal fasting blood glucose level for a healthy adult?",
+    "options": ["70 - 100 mg/dL", "140 - 180 mg/dL", "200 - 250 mg/dL", "Above 300 mg/dL"],
+    "correct_answer": "70 - 100 mg/dL",
+    "explanation": "According to standard clinical guidelines, a normal fasting plasma glucose concentration for a healthy, non-diabetic adult is typically between 70 and 100 mg/dL (3.9 to 5.6 mmol/L)."
   },
   {
     "id": 83,
-    "question": "Aldosterone antagonist",
-    "options": ["Spironolactone", "Amiloride", "Mannitol", "Acetazolamide"],
-    "correct_answer": "Spironolactone",
-    "explanation": "Spironolactone competitively blocks mineralocorticoid receptors, preventing aldosterone-driven sodium-potassium transport changes."
+    "question": "The primary biomarker measured in clinical laboratories to assess long-term glycemic control over the preceding 2 to 3 months in diabetic patients is",
+    "options": ["Serum creatinine", "Glycated hemoglobin (HbA1c)", "Blood urea nitrogen", "Total cholesterol matrix"],
+    "correct_answer": "Glycated hemoglobin (HbA1c)",
+    "explanation": "Glycated hemoglobin (HbA1c) measures the percentage of hemoglobin bound to glucose. Because red blood cells have a lifespan of about 120 days, HbA1c provides a reliable index of a patient's average blood glucose control over the past 8-12 weeks."
   },
   {
     "id": 84,
-    "question": "Antimalarial drug used in Rheumatoid arrthritis",
-    "options": ["Mepacrine", "Chloroquine", "Artemisine", "Pamaquine"],
-    "correct_answer": "Chloroquine",
-    "explanation": "Chloroquine (and hydroxychloroquine) possesses lysosomotropic and immunomodulatory properties that make it an effective DMARD for rheumatoid arthritis."
+    "question": "An elevation in serum levels of which enzyme is highly specific for evaluating acute pancreatic inflammation (pancreatitis)?",
+    "options": ["Alanine aminotransferase (ALT)", "Amylase and Lipase", "Creatine kinase (CK-MB)", "Alkaline phosphatase (ALP)"],
+    "correct_answer": "Amylase and Lipase",
+    "explanation": "Serum amylase and lipase are digestive enzymes synthesized by pancreatic acinar cells. Acute inflammation of the pancreas causes these enzymes to leak into the bloodstream, making their elevation a classic diagnostic marker for acute pancreatitis."
   },
   {
     "id": 85,
-    "question": "Selenium Sulfide is used as",
-    "options": ["Antimalarial", "Antileprotic", "Antifungal", "Antidandruff"],
-    "correct_answer": "Antidandruff",
-    "explanation": "Selenium sulfide reduces epidermal hyper-proliferation and clears Malassezia species, making it a standard ingredient in antidandruff shampoos."
+    "question": "Which clinical laboratory parameter serves as an essential index to evaluate a patient's absolute renal filtration efficiency?",
+    "options": ["Serum bilirubin", "Serum creatinine and Glomerular Filtration Rate (GFR)", "Prothrombin time", "Aspartate aminotransferase (AST)"],
+    "correct_answer": "Serum creatinine and Glomerular Filtration Rate (GFR)",
+    "explanation": "Creatinine is a metabolic waste product from muscle breakdown that is filtered by the kidneys. Elevated serum creatinine levels, alongside a reduced Glomerular Filtration Rate (GFR), serve as key clinical indicators of impaired renal function."
   },
   {
     "id": 86,
-    "question": "The process of loosing water of crystallisation from a substance is",
-    "options": ["Exudation", "Efflorescence", "Delequescence", "Diaphoretic"],
-    "correct_answer": "Efflorescence",
-    "explanation": "Efflorescence occurs when a hydrated crystalline substance loses its water of crystallization to the surrounding dry atmosphere."
+    "question": "The standard diagnostic screening test used to detect the presence of protein molecules in a patient's urine sample is the",
+    "options": ["Benedict's test", "Sulfosalicylic acid test / Dipstick protein test", "Hay's surface tension test", "Rothera's nitroprusside test"],
+    "correct_answer": "Sulfosalicylic acid test / Dipstick protein test",
+    "explanation": "Proteinuria can be screened using a standard dipstick or confirmed via turbidimetric methods like the sulfosalicylic acid test, which precipitates dissolved proteins out of solution to indicate renal structural damage."
   },
   {
     "id": 87,
-    "question": "Plantago ovata is used as",
-    "options": ["Expectorant", "Sweetening agent", "Analgesic", "Laxative"],
-    "correct_answer": "Laxative",
-    "explanation": "Plantago ovata (Isabgol) seeds and husks contain mucilage that absorbs water in the gut, working as a bulk-forming laxative."
+    "question": "An increase in the total white blood cell count above the normal physiological threshold is clinically designated as",
+    "options": ["Leukocytosis", "Leukopenia", "Erythrocytopenia", "Granulocytopenia"],
+    "correct_answer": "Leukocytosis",
+    "explanation": "Leukocytosis is an elevated white blood cell (WBC) count, often occurring as a normal physiological response to acute bacterial infections, systemic inflammation, or physical stress."
   },
   {
     "id": 88,
-    "question": "Sucrose is a",
-    "options": ["Hexose", "Monosaccharides", "Disaccharides", "Polysaccharides"],
-    "correct_answer": "Disaccharides",
-    "explanation": "Sucrose is a disaccharide carbohydrate composed of glucose and fructose monosaccharide units joined by an alpha-1,2-glycosidic bond."
+    "question": "Which of the following blood lipid components is referred to as 'good cholesterol' due to its role in reverse cholesterol transport?",
+    "options": ["Low-Density Lipoprotein (LDL)", "Very-Low-Density Lipoprotein (VLDL)", "High-Density Lipoprotein (HDL)", "Triglycerides"],
+    "correct_answer": "High-Density Lipoprotein (HDL)",
+    "explanation": "High-Density Lipoprotein (HDL) is known as 'good cholesterol' because it participates in reverse cholesterol transport, clearing excess cholesterol from peripheral tissues and blood vessels and returning it to the liver for excretion."
   },
   {
     "id": 89,
-    "question": "An antidiabetic plant drug:",
-    "options": ["Withania somnifera", "Saraca indica", "Urginea maritima", "Gymnema sylvestre"],
-    "correct_answer": "Gymnema sylvestre",
-    "explanation": "Gymnema sylvestre (Gurmar) contains gymnemic acids that interact with sweetness and glucose absorption profiles, working as a natural antidiabetic."
+    "question": "The presence of ketone bodies in a patient's urine sample (ketonuria) is a classic metabolic hallmark of",
+    "options": ["Acute glomerulonephritis", "Uncontrolled Diabetes Mellitus / Diabetic Ketoacidosis", "Hepatic cirrhosis", "Hypothyroidism"],
+    "correct_answer": "Uncontrolled Diabetes Mellitus / Diabetic Ketoacidosis",
+    "explanation": "When cells cannot utilize glucose due to an absolute lack of insulin, the body breaks down free fatty acids for energy. This hepatic pathway produces excess ketone bodies (acetoacetate, beta-hydroxybutyrate, acetone), leading to ketoacidosis and ketonuria."
   },
   {
     "id": 90,
-    "question": "A tropane alkaloid:",
-    "options": ["Atropine", "Reserpine", "Ergometrine", "Diosgenin"],
-    "correct_answer": "Atropine",
-    "explanation": "Atropine is a classic tropane alkaloid derived from Solanaceae species such as Atropa belladonna."
+    "question": "Which of the following laboratory values indicates a condition of hyperkalemia?",
+    "options": ["Serum potassium level above 5.0 mEq/L", "Serum sodium level below 135 mEq/L", "Serum calcium level below 8.5 mg/dL", "Serum potassium level below 3.5 mEq/L"],
+    "correct_answer": "Serum potassium level above 5.0 mEq/L",
+    "explanation": "Hyperkalemia is defined as an elevated serum potassium concentration exceeding the normal physiological limit, typically specified as greater than 5.0 to 5.5 mEq/L. It can cause dangerous cardiac arrhythmias."
   },
   {
     "id": 91,
-    "question": "Which one of the following is referred to as Good Cholesterol:",
-    "options": ["Triglycerides", "High density Lipoproteins", "Low density Lipoproteins", "Chylomicrons"],
-    "correct_answer": "High density Lipoproteins",
-    "explanation": "High-Density Lipoprotein (HDL) is known as 'good cholesterol' because it promotes reverse cholesterol transport, removing lipids from vessels."
+    "question": "The clinical term 'teratogenicity' refers to a drug's capacity to induce",
+    "options": ["Malignant cellular transformations", "Structural or functional defects in a developing fetus", "Severe hepatic parenchymal necrosis", "Irreversible bone marrow suppression"],
+    "correct_answer": "Structural or functional defects in a developing fetus",
+    "explanation": "Teratogenicity is the property of a chemical agent or drug to cause structural abnormalities or functional defects in a fetus when administered to a pregnant woman during critical stages of embryonic development."
   },
   {
     "id": 92,
-    "question": "Which part of the plant 'Opium poppy' is used for obtaining the active principles:",
-    "options": ["dried latex from stem", "dried latex from capsules", "dried latex from root", "dried latex from shoots"],
-    "correct_answer": "dried latex from capsules",
-    "explanation": "Opium and its alkaloids (morphine, codeine) are obtained by incising the unripe, scoring seed capsules of Papaver somniferum to harvest dried latex."
+    "question": "The clinical co-administration of an antacid containing divalent aluminum or magnesium ions alongside oral tetracycline represents an example of which type of interaction?",
+    "options": ["Drug-Drug interaction affecting absorption via chelation", "Drug-Food interaction affecting metabolism", "Drug-Laboratory test interference", "Physiological drug antagonism"],
+    "correct_answer": "Drug-Drug interaction affecting absorption via chelation",
+    "explanation": "Divalent and trivalent cations (like Al3+, Mg2+, Ca2+) chemically chelate with tetracyclic rings, forming insoluble coordination complexes that cannot be absorbed across the gastrointestinal mucosa, significantly lowering antibiotic efficacy."
   },
   {
     "id": 93,
-    "question": "Proton pump inhibitor used in the treatment of peptic ulcer",
-    "options": ["Rabeprazole", "Ranitidine", "Misoprostol", "Sucralfate"],
-    "correct_answer": "Rabeprazole",
-    "explanation": "Rabeprazole is a proton pump inhibitor (PPI) that covalently binds to the H+/K+-ATPase pump system inside gastric parietal cells, blocking acid secretion."
+    "question": "The concurrent interaction of barbiturates with Monoamine Oxidase Inhibitors (MAOIs) can result in",
+    "options": ["Prolonged and intensified central nervous system depression", "Severe systemic hemorrhage", "Acute cataract formation", "Irreversible alopecia"],
+    "correct_answer": "Prolonged and intensified central nervous system depression",
+    "explanation": "MAOIs can inhibit the hepatic microsomal enzymes responsible for metabolizing barbiturates. This slows down barbiturate clearance, causing prolonged and intensified sedative and central nervous system depressant effects."
   },
   {
     "id": 94,
-    "question": "An example for a drug that induces cytochrome P450:",
-    "options": ["Phenytoin", "Omeprazole", "Allopurinol", "Chloramphenicol"],
-    "correct_answer": "Phenytoin",
-    "explanation": "Phenytoin is a well-established hepatic microsomal enzyme inducer that accelerates the metabolic breakdown of co-administered drugs."
+    "question": "Which specific agent is administered as an intravenous chelating antidote to manage acute iron toxicity?",
+    "options": ["Atropine sulphate", "Deferoxamine", "Edetate calcium disodium", "Tannic acid solution"],
+    "correct_answer": "Deferoxamine",
+    "explanation": "Deferoxamine is an iron-chelating agent produced by *Streptomyces pilosus*. It binds selectively to ferric (Fe3+) ions to form ferrioxamine, a stable, water-soluble complex that is easily excreted by the kidneys."
   },
   {
     "id": 95,
-    "question": "Physostigmine is an example for",
-    "options": ["Adrenergic durg", "Anticholinergic drug", "Adrenergic blocking drug", "Anticholinesterase"],
-    "correct_answer": "Anticholinesterase",
-    "explanation": "Physostigmine is a reversible anticholinesterase agent that blocks acetylcholinesterase, prolonging the lifespan of acetylcholine in synaptic spaces."
+    "question": "Which physical or clinical method is traditionally performed in emergency rooms to stimulate respiratory effort or reverse standard narcotic depression reflexively?",
+    "options": ["Anal stretch / Controlled mechanical ventilation", "Universal antidote administration", "Gastric lavage with warm saline", "Saline purging"],
+    "correct_answer": "Anal stretch / Controlled mechanical ventilation",
+    "explanation": "The mechanical 'anal stretch' (dilating the anal sphincter) is an established sensory resuscitation reflex used to stimulate the respiratory center during emergency asphyxia or deep drug-induced respiratory depression."
   },
   {
     "id": 96,
-    "question": "A Non Steroidal Anti Inflammatory Drug derived from anthranilic acid:",
-    "options": ["Mephenemic acid", "Ibuprofen", "Indomethacin", "Diclofenac Sodium"],
-    "correct_answer": "Mephenemic acid",
-    "explanation": "Mefenamic acid belongs structurally to the fenamate chemical family, which are derivatives of anthranilic acid."
+    "question": "Which chemical agent is intravenously administered to cause alkalinization of urine to manage acute barbiturate poisoning?",
+    "options": ["Sodium nitrate", "Potassium citrate", "Sodium bicarbonate", "Sodium lactate"],
+    "correct_answer": "Sodium bicarbonate",
+    "explanation": "Intravenous sodium bicarbonate alkalinizes the urine, converting weak organic acids like phenobarbital into their ionized, water-soluble forms within the renal tubules. This prevents their reabsorption and accelerates their excretion."
   },
   {
     "id": 97,
-    "question": "A hormone secreted by the anterior lobe of pituitary gland:",
-    "options": ["Mineralocorticoids", "Gonadotropin releasing hormone", "Growth hormone", "Thyrotropin releasing hormone"],
-    "correct_answer": "Growth hormone",
-    "explanation": "Growth Hormone (somatotropin) is synthesized and released by somatotroph cells in the anterior pituitary gland."
+    "question": "Which medication is clinically recommended as a safe first-line choice to relieve morning sickness (hyperemesis gravidarum) during the first trimester of pregnancy?",
+    "options": ["Thalidomide", "Phenytoin", "Dicyclomine", "Pyridoxine (Vitamin B6)"],
+    "correct_answer": "Pyridoxine (Vitamin B6)",
+    "explanation": "Pyridoxine (Vitamin B6), often combined with the antihistamine doxylamine, is recommended by clinical guidelines as a safe, non-teratogenic first-line treatment for nausea and vomiting during pregnancy."
   },
   {
     "id": 98,
-    "question": "An drug which inhibits spermatogenesis, used as male contraceptive",
-    "options": ["Tamoxifen", "Norethindrone", "Levonorgestrel", "Gossypol"],
-    "correct_answer": "Gossypol",
-    "explanation": "Gossypol is a natural polyphenolic compound isolated from cotton plants that acts as a male contraceptive by suppressing spermatogenesis."
+    "question": "The presentation of piloerection ('gooseflesh') is a classic physical withdrawal symptom associated with physical dependence on which class of drugs?",
+    "options": ["Barbiturates", "Alcohol", "Narcotic opioids", "LSD"],
+    "correct_answer": "Narcotic opioids",
+    "explanation": "Abrupt withdrawal from narcotic opioids (such as heroin or morphine) causes an overactivation of the sympathetic nervous system, leading to classic withdrawal symptoms like rhinorrhea, lacrimation, diaphoresis, and piloerection ('gooseflesh')."
   },
   {
     "id": 99,
-    "question": "An Angiotensin antagonist:",
-    "options": ["Captopril", "Losartan", "Verapamil", "Nicorandil"],
-    "correct_answer": "Losartan",
-    "explanation": "Losartan is an Angiotensin II receptor blocker (ARB) that blocks the AT1 receptor subtype, whereas Captopril is an ACE inhibitor."
+    "question": "The clinical condition defined as 'a state of periodic or chronic intoxication produced by the repeated consumption of a drug' is designated as",
+    "options": ["Drug tolerance", "Drug misuse", "Detoxification", "Drug addiction"],
+    "correct_answer": "Drug addiction",
+    "explanation": "The World Health Organization defines drug addiction as a state of periodic or chronic intoxication produced by the repeated consumption of a natural or synthetic drug, characterized by an overpowering compulsion to continue taking it."
   },
   {
     "id": 100,
-    "question": "Lovastatin is",
-    "options": ["Antifibrinolytic agent", "H2 receptor antagonist", "HMG Co-A reductase inhibitor", "Lipoprotein lipase activator"],
-    "correct_answer": "HMG Co-A reductase inhibitor",
-    "explanation": "Lovastatin is a statin that competitively blocks HMG-CoA reductase, the rate-limiting enzyme in hepatic cholesterol synthesis pathways."
+    "question": "Which type of clinical study design evaluates an experimental drug group against a control group concurrently, without revealing group assignments to either the subjects or the investigators?",
+    "options": ["Single-blind study", "Double-blind randomized controlled trial", "Retrospective cohort review", "Cross-sectional survey study"],
+    "correct_answer": "Double-blind randomized controlled trial",
+    "explanation": "In a double-blind study design, neither the human trial subjects nor the evaluating clinical investigators know who is receiving the active drug versus the placebo. This helps eliminate subjective allocation and observation biases during testing."
   }
 ]
