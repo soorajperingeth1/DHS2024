@@ -209,76 +209,7 @@
     "correct_answer": "Caffeine",
     "explanation": "Caffeine (1,3,7-trimethylxanthine) is a xanthine alkaloid that contains a fused pyrimidine-imidazole ring system, defining it as a purine derivative."
   },
-  {
-    "id": 31,
-    "question": "The fundamental unit of data storage in a computer's memory is a/an",
-    "options": ["Bit", "Byte", "Pixel", "Algorithm"],
-    "correct_answer": "Byte",
-    "explanation": "While a bit is the smallest binary digit (0 or 1), a 'Byte' (consisting of 8 bits) is traditionally recognized as the fundamental addressable unit of data storage in computer memory architectures."
-  },
-  {
-    "id": 32,
-    "question": "The dynamic data structure that operates on a 'Last-In, First-Out' (LIFO) access pattern is a",
-    "options": ["Queue", "Stack", "Linked List", "Tree"],
-    "correct_answer": "Stack",
-    "explanation": "A stack is a linear data structure that follows the LIFO (Last-In, First-Out) principle, where insertions and deletions take place at the same end, called the top."
-  },
-  {
-    "id": 33,
-    "question": "Which of the following functions as an output device for a computer system?",
-    "options": ["Keyboard", "Mouse", "Monitor", "Scanner"],
-    "correct_answer": "Monitor",
-    "explanation": "A monitor is an electronic output device that displays video, graphics, and text processed by the computer's graphics card, whereas keyboards, mice, and scanners are input devices."
-  },
-  {
-    "id": 34,
-    "question": "RAM is classified as what type of memory storage?",
-    "options": ["Volatile and permanent", "Volatile and temporary", "Non-volatile and temporary", "Non-volatile and permanent"],
-    "correct_answer": "Volatile and temporary",
-    "explanation": "Random Access Memory (RAM) is volatile, temporary memory. It requires continuous electrical power to retain data; turning off the computer clears all contents stored within it."
-  },
-  {
-    "id": 35,
-    "question": "A network topology where all computational nodes are connected directly to a central hub is a",
-    "options": ["Bus topology", "Ring topology", "Star topology", "Mesh topology"],
-    "correct_answer": "Star topology",
-    "explanation": "In a star network topology, each individual network host or node is connected directly to a central hub, switch, or router via dedicated communication lines."
-  },
-  {
-    "id": 36,
-    "question": "The core software component that directly interfaces with the computer hardware and manages system resources is the",
-    "options": ["Compiler", "Kernel", "Application", "Utility software"],
-    "correct_answer": "Kernel",
-    "explanation": "The kernel is the central, essential core component of an Operating System (OS). It exercises absolute control over everything in the system and directly bridges application software to hardware processing."
-  },
-  {
-    "id": 37,
-    "question": "The primary function of a network router is to",
-    "options": ["Forward data packets between different networks", "Store database backups", "Compile source code files", "Perform floating-point calculations"],
-    "correct_answer": "Forward data packets between different networks",
-    "explanation": "A router is a specialized networking layer device that analyzes destination IP paths to select optimal routes and forward data packets onward across interconnected computer networks."
-  },
-  {
-    "id": 38,
-    "question": "Which protocol is universally utilized to secure communication sessions over the World Wide Web?",
-    "options": ["FTP", "SMTP", "HTTP", "HTTPS"],
-    "correct_answer": "HTTPS",
-    "explanation": "Hypertext Transfer Protocol Secure (HTTPS) uses Transport Layer Security (TLS/SSL) encryption to secure communication and protect data integrity over the internet."
-  },
-  {
-    "id": 39,
-    "question": "The primary role of a compiler in software development is to",
-    "options": ["Execute high-level source code scripts directly", "Translate source code into lower-level machine language", "Manage local area network traffic patterns", "Defragment physical hard drive storage sectors"],
-    "correct_answer": "Translate source code into lower-level machine language",
-    "explanation": "A compiler is a specialized translation program that converts an entire program written in a high-level source programming language into low-level machine code or binary instructions that a CPU can execute."
-  },
-  {
-    "id": 40,
-    "question": "Which language is universally utilized to structure and query relational databases?",
-    "options": ["HTML", "SQL", "Python", "C++"],
-    "correct_answer": "SQL",
-    "explanation": "Structured Query Language (SQL) is the global standard programming language used to manage, manipulate, query, and maintain structured data stored within relational database management systems (RDBMS)."
-  },
+
   {
     "id": 41,
     "question": "The operational framework used to manage and document medications across hospital departments is a/an",
